@@ -1,0 +1,6 @@
+{
+  "summary":  "Implementation plan for WokDrop, a beginner-friendly Kotlin and Jetpack Compose Chinese restaurant food delivery app with offline Room database persistence, search and category filtering, cart management, and past order history.",
+  "updatedAt":  "2026-12-29T10:46:44.116410669Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

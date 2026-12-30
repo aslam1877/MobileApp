@@ -1,0 +1,116 @@
+<resources>
+    <string name="app_name">Chowpati Chinese</string>
+    <string name="brand_tagline">Family Restaurant · Since 1997</string>
+    <string name="delivery_eta">20–30 min</string>
+    <string name="delivery_free_threshold">Free delivery over ₹300</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_menu">Menu</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_orders">Orders</string>
+
+    <!-- Menu Screen -->
+    <string name="hero_badge">100% VEG MENU · SINCE 1997</string>
+    <string name="hero_title">Chowpati\'s\nVeg Kitchen</string>
+    <string name="hero_subtitle">Pav bhaji, dabeli, Chinese bhel, sizzling rice, soups, and noodles.</string>
+    <string name="search_placeholder">Search pav bhaji, manchurian, noodles…</string>
+    <string name="clear_search">Clear search</string>
+    <string name="view_cart_cta">View Cart</string>
+    <string name="veg_badge">VEG</string>
+    <string name="popular_badge">POPULAR</string>
+    <string name="empty_search_title">No dishes found</string>
+    <string name="empty_search_subtitle">Try another dish name or switch back to all categories.</string>
+    <string name="reset_filters">Reset Filters</string>
+    <string name="add_button">Add</string>
+    <string name="choose_size_button">Sizes</string>
+    <string name="portion_label">Choose portion</string>
+    <string name="cd_decrease_qty">Decrease quantity</string>
+    <string name="cd_increase_qty">Increase quantity</string>
+    <string name="cd_remove_item">Remove item</string>
+    <string name="cd_cart_badge">Cart items</string>
+
+    <!-- Dish Detail Sheet -->
+    <string name="prep_time_format">%1$d min</string>
+    <string name="note_label">Kitchen note (optional)</string>
+    <string name="note_placeholder">e.g., Extra chili crisp, no scallions…</string>
+    <string name="add_to_cart_format">Add to Cart · %1$s</string>
+    <string name="spice_none">Mild</string>
+    <string name="spice_low">Light heat</string>
+    <string name="spice_medium">Medium spicy</string>
+    <string name="spice_high">Fiery</string>
+
+    <!-- Cart Screen -->
+    <string name="cart_title">Your Cart</string>
+    <string name="clear_cart">Clear</string>
+    <string name="clear_cart_dialog_title">Clear your cart?</string>
+    <string name="clear_cart_dialog_body">This removes all dishes currently saved in your cart.</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm_clear">Clear cart</string>
+    <string name="delivery_details_title">Delivery Details</string>
+    <string name="customer_name_label">Your name</string>
+    <string name="customer_name_error">Please enter your name</string>
+    <string name="address_label">Delivery address</string>
+    <string name="address_error">Please enter a delivery address</string>
+    <string name="bill_summary_title">Bill Summary</string>
+    <string name="subtotal_label">Subtotal</string>
+    <string name="delivery_fee_label">Delivery fee</string>
+    <string name="free_label">FREE</string>
+    <string name="tax_label">GST (5%)</string>
+    <string name="total_label">Total</string>
+    <string name="place_order_format">Place Order · %1$s</string>
+    <string name="empty_cart_title">Your wok is empty</string>
+    <string name="empty_cart_subtitle">Add pav bhaji, Manchurian, rice, or noodles from the menu to get started.</string>
+    <string name="browse_menu">Browse Menu</string>
+    <string name="free_delivery_unlocked">Free delivery unlocked!</string>
+    <string name="free_delivery_remaining">Add %1$s more for free delivery</string>
+
+    <!-- Order History Screen -->
+    <string name="orders_title">Past Orders</string>
+    <string name="orders_subtitle">Saved offline on this device</string>
+    <string name="empty_orders_title">No orders yet</string>
+    <string name="empty_orders_subtitle">Once you place an order, it will appear here so you can reorder anytime.</string>
+    <string name="reorder_button">Reorder</string>
+    <string name="order_items_header">Items ordered</string>
+    <string name="deliver_to_prefix">Deliver to: %1$s</string>
+    <string name="status_preparing">Preparing</string>
+    <string name="status_delivered">Delivered</string>
+    <string name="mark_delivered">Mark Delivered</string>
+    <string name="order_payment_prefix">Payment: %1$s (%2$s)</string>
+
+    <!-- Bottom Navigation (Profile) -->
+    <string name="nav_profile">Profile</string>
+
+    <!-- Payment Section (Cart) -->
+    <string name="payment_section_title">Payment Method</string>
+    <string name="payment_demo_badge">DEMO MODE</string>
+    <string name="payment_demo_disclaimer">Practice checkout only — never enter real card numbers or UPI PINs.</string>
+    <string name="payment_cod_desc">Pay cash when your order arrives</string>
+    <string name="payment_upi_desc">Simulated instant UPI approval</string>
+    <string name="payment_card_desc">Simulated test card •••• 4242</string>
+
+    <!-- Profile & Login Screen -->
+    <string name="profile_title">Your Profile</string>
+    <string name="auth_title">Welcome back</string>
+    <string name="auth_signup_title">Create account</string>
+    <string name="auth_subtitle">Sign in to save your delivery details and order stats locally on this device.</string>
+    <string name="auth_tab_login">Sign In</string>
+    <string name="auth_tab_signup">Sign Up</string>
+    <string name="auth_full_name">Full name</string>
+    <string name="auth_email">Email address</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_phone">Phone number (optional)</string>
+    <string name="auth_address">Default delivery address (optional)</string>
+    <string name="auth_login_button">Sign In</string>
+    <string name="auth_signup_button">Create Account</string>
+    <string name="auth_show_password">Show password</string>
+    <string name="auth_hide_password">Hide password</string>
+    <string name="profile_active_badge">SIGNED IN</string>
+    <string name="profile_local_note">Saved offline with Room + salted password hashing. Ready to upgrade to Firebase Auth later.</string>
+    <string name="profile_edit_title">Saved Details</string>
+    <string name="profile_save_button">Save Changes</string>
+    <string name="profile_sign_out">Sign Out</string>
+    <string name="sign_out_dialog_title">Sign out?</string>
+    <string name="sign_out_dialog_body">Your account and past orders stay safely saved on this device.</string>
+    <string name="stat_orders">Orders</string>
+    <string name="stat_spent">Total Spent</string>
+</resources>

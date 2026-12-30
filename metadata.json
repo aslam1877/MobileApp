@@ -1,0 +1,6 @@
+{
+  "name": "Chowpati Chinese",
+  "description": "Modern Chinese restaurant delivery app built with Kotlin, Jetpack Compose, and offline Room database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
